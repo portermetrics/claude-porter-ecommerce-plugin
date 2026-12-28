@@ -1,0 +1,28 @@
+{
+  "name": "porter-ecommerce",
+  "description": "Official Porter Metrics plugins for Claude — marketing data, reports and campaign management across 25+ ad and analytics platforms.",
+  "owner": {
+    "name": "Porter Metrics Inc",
+    "url": "https://portermetrics.com"
+  },
+  "plugins": [
+    {
+      "name": "porter-ecommerce",
+      "displayName": "E-commerce by Porter Metrics",
+      "source": "./",
+      "version": "0.1.0",
+      "description": "Use Shopify order and refund data to identify which products drove a change in ecommerce revenue. Compare product sales, refunds and order value across periods.",
+      "category": "marketing",
+      "tags": [
+        "shopify",
+        "ecommerce",
+        "e-commerce",
+        "online-store",
+        "sales",
+        "orders"
+      ],
+      "homepage": "https://mcp.portermetrics.com/install",
+      "repository": "https://github.com/portermetrics/claude-porter-ecommerce-plugin"
+    }
+  ]
+}
