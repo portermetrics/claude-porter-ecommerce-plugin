@@ -22,7 +22,8 @@
         "orders"
       ],
       "homepage": "https://mcp.portermetrics.com/install",
-      "repository": "https://github.com/portermetrics/claude-porter-ecommerce-plugin"
+      "repository": "https://github.com/portermetrics/claude-porter-ecommerce-plugin",
+      "license": "LicenseRef-Proprietary"
     }
   ]
 }
