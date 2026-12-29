@@ -10,7 +10,7 @@
       "name": "porter-ecommerce",
       "displayName": "E-commerce by Porter Metrics",
       "source": "./",
-      "version": "0.2.1",
+      "version": "0.2.2",
       "description": "Use Shopify order and refund data to identify which products drove a change in ecommerce revenue. Compare product sales, refunds and order value across periods.",
       "category": "marketing",
       "tags": [
