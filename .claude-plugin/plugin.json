@@ -1,7 +1,7 @@
 {
   "name": "porter-ecommerce",
   "displayName": "E-commerce by Porter Metrics",
-  "version": "0.1.0",
+  "version": "0.2.0",
   "license": "LicenseRef-Proprietary",
   "description": "Use Shopify order and refund data to identify which products drove a change in ecommerce revenue. Compare product sales, refunds and order value across periods.",
   "author": {
